@@ -1,9 +1,8 @@
 Hi, I’m Rachel!
-Welcome to my GitHub Profile
+Welcome to my GitHub
 
-  I’m a student for Computer Science at Jerusalem College of Technology on the Tal campus
-  I can code in C, C++, C# and Python
-  but am still a beginner in some others I'm currently learning
+  I’m a software engineer with a degree in Computer Science from Jerusalem College of Technology
+  languages I know and have projects here in: in C++, C#, Java, Kotlin and Python
   
 :)
-Thanks for stopping by, hope you enjoyed what you found!
+Thanks for stopping by, hope you enjoy what you found!
